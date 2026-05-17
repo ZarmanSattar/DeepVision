@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+uploads/
+deepvision.db
+model_weights.pth
+build/
+.dart_tool/
+.idea/
